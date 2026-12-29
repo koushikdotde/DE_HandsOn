@@ -1,0 +1,39 @@
+# Python cache and builds
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.databrickscfg
+.databricks/
+
+# Generated data
+data/
+*.csv
+*.xlsx
+*.parquet
+
+# Test and notebook files
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Logs, IDE and OS files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
